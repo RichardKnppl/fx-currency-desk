@@ -1,0 +1,11 @@
+Requirement-ID;Requirement;Status (umgesetzt/teilweise/nicht umgesetzt);Ort/Datei/URL;Test-ID;Kommentar
+GEN-01;Mindestens zwei sinnvoll verknüpfte HTML-Seiten;umgesetzt;index.html, info.html;T-03;
+GEN-02;Externe gemeinsame CSS-Datei;umgesetzt;style.css;;
+GEN-03;Mindestens ein Nutzer-Event mit JavaScript-Logik;umgesetzt;script.js (submit);T-02;
+GEN-04;Mindestens ein externer API-Request mit fetch();umgesetzt;script.js;T-01;
+GEN-05;JSON-Antwort wird verarbeitet und relevante Felder werden extrahiert;umgesetzt;script.js;T-01;date, base, quote, rate
+GEN-06;Daten werden als dynamische HTML-Elemente dargestellt;umgesetzt;script.js (zeigeErgebnis);T-01;
+GEN-07;Lade-/Leer-/Fehlerzustand wird verständlich behandelt;umgesetzt;script.js;T-04, T-05, T-07;
+GEN-08;Öffentliches Git-Repository mit mindestens fünf sinnvollen Commits;nicht umgesetzt;;;noch offen
+GEN-09;README.md mit Projekt-, API-, Testing- und Known-Issues-Dokumentation;teilweise;README.md;;Testergebnisse und Links fehlen
+GEN-10;Finale Version auf eigener Legacy-Subdomain öffentlich erreichbar;nicht umgesetzt;;;noch offen

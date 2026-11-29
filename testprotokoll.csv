@@ -1,0 +1,9 @@
+Test-ID;Requirement-ID;Kategorie;Vorbedingung;Testdaten;Testschritte;Erwartetes Ergebnis;Tatsächliches Ergebnis;Status;Evidenz;Browser/Viewport;Datum
+T-01;GEN-04/05/06;Happy Path;Projektseite geöffnet;gültige Standardwerte;Aktion ausl�sen -> Request im Network pr�fen -> Ausgabe beobachten;HTTP erfolgreich, JSON verarbeitet und erwartete Daten dynamisch sichtbar;;;Screenshot + URL + Network;;
+T-02;GEN-03/06;Interaktion;Formular/Steuerung sichtbar;gültige alternative Eingabe;Wert ändern -> Aktion auslösen -> DOM beobachten;Neue Eingabe beeinflusst Ergebnis bzw. Darstellung;;;Screenshot;;
+T-03;GEN-01;Navigation;Startseite geöffnet;Menülink;Menüpunkt anklicken -> Zielseite prüfen;Richtige Seite wird geladen und Navigation bleibt benutzbar;;;Screenshot + URL;;
+T-04;GEN-07;Negativtest;Formular sichtbar;leere Eingabe;Eingabe leer lassen -> Aktion auslösen;Kein sinnloser Request bzw. verständliche Fehlermeldung;;;Screenshot;;
+T-05;GEN-07;Grenzfall;Formular sichtbar;ungültiger/extremer Wert;Grenzwert eingeben -> Aktion auslösen;Anwendung reagiert nachvollziehbar und bleibt bedienbar;;;Screenshot + Console;;
+T-06;GEN-01/07;Bewusster Defekt;Seite mit dokumentiertem Fehler erreichbar;z. B. toter Link/falsches Ziel;Fehler reproduzieren;Abweichung vom Soll wird als FAIL erkannt und dokumentiert;;;Screenshot + URL;;
+T-07;GEN-04/07;Technik/Recovery;DevTools geöffnet;API-Fehler/Offline/Rate-Limit simuliert oder beobachtet;Request auslösen -> Status/Console/Network prüfen;Technischer Fehler wird abgefangen oder zumindest verständlich sichtbar;;;Network + Console;;
+T-08;GEN-01/03;Bedienbarkeit;Projektseite geöffnet;Tastatur / kleiner Viewport;Mit Tab/Enter bedienen bzw. Viewport verkleinern;Kernaktion bleibt grundsätzlich erreichbar und verständlich;;;Screenshot;;
