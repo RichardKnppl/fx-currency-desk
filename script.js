@@ -51,6 +51,12 @@ async function umrechnen(event) {
   const datum = document.getElementById("datum").value;
 
   // Eingabe prüfen
+  // "1.000" ist mehrdeutig (tausend oder eins) und wird deshalb abgelehnt
+  const rohtext = document.getElementById("betrag").value.trim();
+  if (/^-?[1-9]\d{0,2}(\.\d{3})+$/.test(rohtext)) {
+    zeigeFehler("Bitte den Betrag ohne Tausenderpunkt eingeben (z. B. 1000 oder 1000,50).");
+    return;
+  }
   if (Number.isNaN(betrag)) {
     zeigeFehler("Bitte einen numerischen Betrag eingeben (z. B. 100 oder 12,50).");
     return;
