@@ -121,6 +121,10 @@ function zeigeErgebnis(betrag, daten, ziel) {
   const box = document.createElement("div");
   box.className = "ergebnis";
 
+  const gross = document.createElement("p");
+  gross.className = "ziel";
+  gross.textContent = `${zahl(ziel, 2)} ${daten.quote}`;
+
   const zeilen = [
     ["Ausgangsbetrag", `${zahl(betrag, 2)} ${daten.base}`],
     ["Kursdatum", daten.date],
@@ -135,11 +139,11 @@ function zeigeErgebnis(betrag, daten, ziel) {
     dt.textContent = name;
     const dd = document.createElement("dd");
     dd.textContent = wert;
-    if (name === "Zielbetrag") dd.className = "ziel";
     dl.append(dt, dd);
   }
-  box.append(dl);
+  box.append(gross, dl);
   ausgabe.append(box);
+  box.scrollIntoView({ behavior: "smooth", block: "nearest" });
 }
 
 // Datumsauswahl auf heute begrenzen (Format YYYY-MM-DD)
