@@ -2,8 +2,9 @@
 
 **Student:in:** Richard Knöppel  
 **Case:** FX Currency Desk (Finanzen / Währungsumrechnung)  
-**Live-URL:** [noch offen]  
-**Public Repository:** [noch offen]
+**Live-URL (Ersatz, GitHub Pages):** https://richardknppl.github.io/fx-currency-desk/  
+**Legacy-Subdomain:** https://richard.it-tools.me (Upload nicht gelungen, siehe Deployment)  
+**Public Repository:** https://github.com/RichardKnppl/fx-currency-desk
 
 ## 1. Kurzbeschreibung
 
@@ -55,24 +56,31 @@ fx-currency-desk/
 ## 7. Testing
 
 Testprotokoll: `testprotokoll.csv`  
-Kurzstatus: noch nicht durchgeführt.
+Kurzstatus (29.11.2026, Firefox): 12 Tests, 10 PASS, 2 FAIL (T-06, T-11), 0 BLOCKED. T-11 wurde behoben und mit T-12 nachgetestet. Screenshots im Ordner `tests/`.
 
 Wichtigste Risiken: ungültige Beträge, API nicht erreichbar, Datum ohne verfügbaren Kurs.
 
 ## 8. Known Issues
 
 - Ungültige Währungscodes sind über die Dropdowns nicht eingebbar. Der Fehlerfall der API (HTTP 404/422) wird trotzdem abgefangen.
-- Tausendertrennzeichen im Betrag (z. B. `1.000,50`) werden nicht akzeptiert.
+- T-06: Beträge mit Tausenderpunkt und Komma (`1.000,50`) werden abgelehnt.
+- T-11 (behoben): `1.000` wurde als `1` gerechnet. Eingaben mit Tausenderpunkt werden jetzt abgelehnt (Nachtest T-12).
 - Kann die Währungsliste nicht geladen werden, stehen nur EUR, USD, CHF, GBP und JPY zur Auswahl.
 
 ## 9. Git / Entwicklungsverlauf
 
-[wird nach den Commits ergänzt]
+1. Projektgerüst: zwei Seiten, CSS, Kursabfrage per fetch
+2. Negative Beträge und ungültiges Datum abfangen
+3. Neues Farbschema
+4. Ergebnis oben, Titel verlinkt
+5. README, Statusmatrix, Testprotokoll
+6. Fix: Tausenderpunkt (im Test gefunden)
+7. Testergebnisse und Screenshots
 
 ## 10. AI Coding
 
-KI (Claude Code) wurde verwendet, um HTML, CSS, JavaScript und den Entwurf dieser README zu erstellen. Selbst geprüft / angepasst: [bitte ergänzen]
+KI (Claude Code) wurde verwendet, um HTML, CSS, JavaScript und den Entwurf dieser README zu erstellen. Selbst durchgeführt: Tests T-01 bis T-12 in Firefox mit Screenshots, Rückmeldungen zu Design und Bedienung.
 
 ## 11. Deployment
 
-[noch offen]
+Der Upload per WinSCP auf die Legacy-Subdomain richard.it-tools.me ist nicht gelungen (SFTP-Fehlercode 4, "Failure"). Ersatzweise ist der Stand des Branches main über GitHub Pages veröffentlicht.
