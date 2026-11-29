@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FX Currency Desk – Info &amp; API</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>FX Currency Desk</h1>
+    <nav>
+      <a href="index.html">Rechner</a>
+      <a href="info.html">Info &amp; API</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Info &amp; API</h2>
+    <p>Dieser Rechner nutzt die kostenlose API <a href="https://frankfurter.dev/" target="_blank" rel="noopener">Frankfurter</a> (Referenzkurse der Europäischen Zentralbank u. a.).</p>
+
+    <h3>Verwendeter Endpoint</h3>
+    <p><code>https://api.frankfurter.dev/v2/rate/{von}/{nach}?date={YYYY-MM-DD}</code></p>
+
+    <h3>Verwendete JSON-Felder</h3>
+    <ul>
+      <li><code>date</code> – Kursdatum</li>
+      <li><code>base</code> – Ausgangswährung</li>
+      <li><code>quote</code> – Zielwährung</li>
+      <li><code>rate</code> – Wechselkurs</li>
+    </ul>
+
+    <h3>Berechnung</h3>
+    <p>Zielbetrag = Betrag × <code>rate</code> (im eigenen JavaScript berechnet).</p>
+
+    <h3>Hinweise zur Bedienung</h3>
+    <ul>
+      <li>Betrag muss eine Zahl größer 0 sein (Komma oder Punkt als Dezimaltrennzeichen).</li>
+      <li>Ohne Datum wird der aktuelle Kurs verwendet.</li>
+      <li>Fehler (z. B. API nicht erreichbar) werden direkt auf der Seite angezeigt.</li>
+    </ul>
+
+    <p><a href="index.html">← Zurück zum Rechner</a></p>
+  </main>
+
+  <footer>
+    Richard Knöppel · HWG Webentwicklung &amp; eCommerce WS 2026/27
+  </footer>
+</body>
+</html>

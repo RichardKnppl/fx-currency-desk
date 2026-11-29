@@ -1,0 +1,85 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background: #f4f6f8;
+  color: #1c2b36;
+  line-height: 1.5;
+}
+
+header {
+  background: #12344d;
+  color: #fff;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h1 { margin: 0; font-size: 1.4rem; }
+
+nav a {
+  color: #fff;
+  margin-left: 16px;
+  text-decoration: underline;
+}
+
+main {
+  max-width: 640px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+form {
+  background: #fff;
+  padding: 16px;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+}
+
+.feld { margin-bottom: 12px; }
+
+label { display: block; font-weight: bold; margin-bottom: 4px; }
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+button {
+  padding: 10px 18px;
+  font-size: 1rem;
+  background: #12344d;
+  color: #fff;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:disabled { background: #7a8a96; cursor: wait; }
+
+#status { margin-top: 16px; min-height: 1.5em; }
+.fehler { color: #a40000; font-weight: bold; }
+.laden { color: #555; font-style: italic; }
+
+.ergebnis {
+  background: #fff;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin-top: 12px;
+}
+
+.ergebnis dl { margin: 0; }
+.ergebnis dt { font-weight: bold; margin-top: 8px; }
+.ergebnis dd { margin: 0; }
+.ergebnis .ziel { font-size: 1.4rem; font-weight: bold; }
+
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  color: #555;
+}
