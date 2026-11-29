@@ -1,6 +1,6 @@
 # FX Currency Desk
 
-**Student:in:** Richard Knöppel  
+**Student:in:** Richard K.  
 **Case:** FX Currency Desk (Finanzen / Währungsumrechnung)  
 **Live-URL (Ersatz, GitHub Pages):** https://richardknppl.github.io/fx-currency-desk/  
 **Legacy-Subdomain:** https://richard.it-tools.me (Upload nicht gelungen, siehe Deployment)  
@@ -56,7 +56,7 @@ fx-currency-desk/
 ## 7. Testing
 
 Testprotokoll: `testprotokoll.csv`  
-Kurzstatus (29.11.2026, Firefox): 12 Tests, 10 PASS, 2 FAIL (T-06, T-11), 0 BLOCKED. T-11 wurde behoben und mit T-12 nachgetestet. Screenshots im Ordner `tests/`.
+Kurzstatus (29.11.2026, Firefox): 13 Tests, 11 PASS, 2 FAIL (T-06, T-11), 0 BLOCKED. T-11 wurde behoben und mit T-12 nachgetestet. Screenshots im Ordner `tests/`.
 
 Wichtigste Risiken: ungültige Beträge, API nicht erreichbar, Datum ohne verfügbaren Kurs.
 
@@ -79,7 +79,9 @@ Wichtigste Risiken: ungültige Beträge, API nicht erreichbar, Datum ohne verfü
 
 ## 10. AI Coding
 
-KI (Claude Code) wurde verwendet, um HTML, CSS, JavaScript und den Entwurf dieser README zu erstellen. Selbst durchgeführt: Tests T-01 bis T-12 in Firefox mit Screenshots, Rückmeldungen zu Design und Bedienung.
+KI (Claude Code) wurde als Werkzeug zur Unterstützung eingesetzt: Beratung, Entwürfe für Code und Dokumentation sowie Hilfe bei der Fehlersuche.
+
+Eigener Beitrag: Vorgaben zu Design und Bedienung, Durchführung der Tests in Firefox mit Screenshots (dabei kam der Tausenderpunkt-Fehler ans Licht), Nachtest des Fixes und Versuch des Deployments.
 
 ## 11. Deployment
 
