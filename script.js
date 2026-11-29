@@ -37,7 +37,8 @@ function zeigeFehler(text) {
 
 function parseBetrag(text) {
   const bereinigt = text.trim().replace(",", ".");
-  if (bereinigt === "" || !/^\d+(\.\d+)?$/.test(bereinigt)) return NaN;
+  // Minus zulassen, damit negative Werte die passende Meldung bekommen
+  if (!/^-?\d+(\.\d+)?$/.test(bereinigt)) return NaN;
   return Number(bereinigt);
 }
 
@@ -60,6 +61,17 @@ async function umrechnen(event) {
   }
   if (!von || !nach) {
     zeigeFehler("Bitte Ausgangs- und Zielwährung wählen.");
+    return;
+  }
+
+  // Unvollständiges oder zukünftiges Datum abfangen
+  const datumFeld = document.getElementById("datum");
+  if (datumFeld.validity.badInput) {
+    zeigeFehler("Das Datum ist unvollständig oder ungültig.");
+    return;
+  }
+  if (datum && datum > datumFeld.max) {
+    zeigeFehler("Das Datum darf nicht in der Zukunft liegen.");
     return;
   }
 
@@ -129,6 +141,9 @@ function zeigeErgebnis(betrag, daten, ziel) {
   box.append(dl);
   ausgabe.append(box);
 }
+
+// Datumsauswahl auf heute begrenzen (Format YYYY-MM-DD)
+document.getElementById("datum").max = new Date().toLocaleDateString("sv-SE");
 
 form.addEventListener("submit", umrechnen);
 ladeWaehrungen();
